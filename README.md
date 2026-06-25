@@ -1,3 +1,4 @@
+姚苏珂-202411081026-计算机师范
 # Differentiable Rendering: Light Position Optimization
 
 ## 项目简介
